@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+huggingface-hub
+accelerate
+bitsandbytes
+sentencepiece
+protobuf
+safetensors
+ninja
+packaging
