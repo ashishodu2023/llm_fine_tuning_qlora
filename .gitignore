@@ -1,0 +1,34 @@
+
+# Virtual Environment
+.venv/
+venv/
+*.venv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor specific
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data and model outputs
+output/
+data.jsonl
+*.safetensors
+
+# Log files
+*.log
